@@ -6,6 +6,7 @@ required_objects <- c(
   "main_time_R", "main_time_reps", "X_pop", "Y_pop",
   "truth", "eta0", "b", "p"
 )
+source("R/packages.R") 
 source("R/config.R")
 source("R/generate_population.R")
 source("R/calibration_function_revised.R")
