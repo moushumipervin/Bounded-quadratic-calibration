@@ -1,0 +1,26 @@
+Computational environment
+=========================
+
+Populate this file using env_info() from the final benchmark run.
+
+Record:
+- R version
+- Operating system
+- CPU model and number of cores
+- BLAS and LAPACK implementation
+- Versions of all relevant R packages
+- Solver options and tolerances
+- Starting values
+- Iteration limits
+- Ridge regularization settings
+- Line-search settings
+- Number of timing repetitions
+- Exact operations included in each timing
+- Whether construction of survey objects and QP matrices is included
+
+Reproducibility checks:
+- The supplied main simulation uses time_reps = 20.
+- The sensitivity call does not explicitly pass time_reps. Check the
+  run_design() default before reporting its timing settings.
+- Confirm that the final benchmarks were run using the corrected code
+  described in the manuscript appendix.

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived release."
+title: "Bounded Quadratic Calibration"
+type: software
+authors:
+  - family-names: "Pervin"
+    given-names: "Moushumi"
+version: 1.0.0
+date-released: 2026-11-28
+repository-code: "https://github.com/YOUR-USERNAME/bounded-quadratic-calibration"
+abstract: >
+  R implementations and simulation studies for bounded quadratic L2
+  calibration in survey sampling.
+keywords:
+  - calibration weighting
+  - survey sampling
+  - bounded weights
+  - quadratic optimization
+  - R
