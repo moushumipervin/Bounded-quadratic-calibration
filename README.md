@@ -5,16 +5,8 @@ R code and simulation scripts for the computational study of bounded quadratic
 
 ## Important status
 
-This repository is a reproducibility scaffold built from the simulation-driver
-and finite-population-generation code supplied so far. The original calibration
-implementation file has **not** yet been incorporated. Before running the
-scripts, add your complete source file as:
-
-`R/calibration_function_revised.R`
-
-Also set the exact simulation values of `gammas` in `R/config.R`. Do not guess
-these values.
-
+This repository is a reproducibility scaffold built from the simulation
+and finite-population-generation code supplied so far. 
 ## Repository structure
 
 ```text
@@ -37,14 +29,7 @@ bounded-quadratic-calibration/
     └── computational_environment.txt
 ```
 
-## Before running
 
-1. Add the original calibration source file to `R/`, named
-   `calibration_function_revised.R`.
-2. Set `gammas` in `R/config.R` to the exact values used in the study.
-3. Check that the original source defines `run_design()` and all table functions
-   called below.
-4. Run commands from the repository root.
 
 The finite population is generated once by `R/generate_population.R`.
 The script intentionally does not call `rm(list = ls())`, so it will not erase
