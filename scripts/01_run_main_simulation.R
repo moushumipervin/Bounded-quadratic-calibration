@@ -6,18 +6,10 @@ required_objects <- c(
   "main_time_R", "main_time_reps", "X_pop", "Y_pop",
   "truth", "eta0", "b", "p"
 )
-missing_objects <- required_objects[
-  !vapply(required_objects, exists, logical(1), inherits = TRUE)
-]
-if (length(missing_objects)) {
-  stop(
-    "Missing required objects: ", paste(missing_objects, collapse = ", "),
-    ". Source R/config.R and R/generate_population.R first."
-  )
-}
-if (!exists("run_design", mode = "function", inherits = TRUE)) {
-  stop("run_design() not found. Source R/calibration_function_revised.R first.")
-}
+source("R/config.R")
+source("R/generate_population.R")
+source("R/calibration_function_revised.R")
+
 
 if (requireNamespace("RhpcBLASctl", quietly = TRUE)) {
   RhpcBLASctl::blas_set_num_threads(1)
