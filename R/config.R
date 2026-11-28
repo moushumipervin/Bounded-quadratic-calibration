@@ -1,7 +1,7 @@
 # Project configuration
 
 
-gammas <- c(0,0.5,1.5)
+gammas <- c(0,0.5,1)
 
 if (is.null(gammas) || length(gammas) == 0L) {
   stop("Set gammas in R/config.R to the exact values used in the study.")
