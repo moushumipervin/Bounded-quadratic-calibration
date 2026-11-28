@@ -17,7 +17,7 @@ bounded-quadratic-calibration/
 ├── R/
 │   ├── config.R
 │   ├── generate_population.R
-│   └── calibration_function_revised.R  # add original source file
+│   └── calibration_function_revised.R 
 ├── scripts/
 │   ├── 01_run_main_simulation.R
 │   ├── 02_generate_tables_7_1_to_7_4.R
