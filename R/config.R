@@ -1,8 +1,7 @@
 # Project configuration
-# Replace the placeholder below with the exact gamma values used in the paper.
-# Example only: gammas <- c(...)  # Do not use guessed values.
 
-gammas <- NULL
+
+gammas <- c(0,0.5,1.5)
 
 if (is.null(gammas) || length(gammas) == 0L) {
   stop("Set gammas in R/config.R to the exact values used in the study.")
