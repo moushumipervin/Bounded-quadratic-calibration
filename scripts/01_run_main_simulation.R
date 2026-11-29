@@ -16,8 +16,7 @@ if (requireNamespace("RhpcBLASctl", quietly = TRUE)) {
   RhpcBLASctl::blas_set_num_threads(1)
 }
 
-results <- lapply(gammas, function(g) {
-  run_design(
+results <- lapply(gammas, function(g) {run_design(
     g,
     n = main_n,
     lo = main_lo,
